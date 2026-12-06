@@ -21,7 +21,7 @@ Applied optimal transport, Data geometry and biological applications, Mathematic
 
 Recent Conferences and Activities 
 ======
-1.  The next SPARK Math and Data Science Summer Camp, hosted by our Department of Mathematics at UNL, is on the way! Generous scholarships will be available, and [preregistration](https://4h.unl.edu/statewide-events-opportunities/big-red-summer-academic-camps/) opens on December 18, 2026. 
+1.  The next SPARK Math and Data Science Summer Camp ([Flyer](/files/SPARK-MDS_2027_Flyer.pdf)), hosted by our Department of Mathematics at UNL, is on the way! Generous scholarships will be available, and [preregistration](https://4h.unl.edu/statewide-events-opportunities/big-red-summer-academic-camps/) opens on December 18, 2026. 
 2.  [2027 AMS Spring Southeastern Sectional Meeting](https://www.ams.org/meetings/sectional/2341_program.html), University of Alabama at Birmingham, Birmingham, Alabama, March 20 - 21, 2027. I will give a talk.
 3.  [Joint Mathematics Meetings (JMM) 2027](https://jointmathematicsmeetings.org/jmm), Chicago, Illinois, January 12 - 15, 2027. I will give a talk.
 4.  [Workshops and 65th IEEE Conference on Decision and Control (CDC 2026)](https://cdc2026.ieeecss.org/), Honolulu, Hawaii, December 14 - 18, 2026.
