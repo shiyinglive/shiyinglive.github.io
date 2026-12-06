@@ -8,7 +8,7 @@ redirect_from:
 ---
 
 ## Recent courses taught at UNL
-* Spring 2027: Functional Analysis (Math 928; graduate)
+* Spring 2027: Functional Analysis (Graduate, Math 928)
 * Fall 2026: Mathematics of Machine Learning (Math 432)
 * Spring 2026: Math in the City (Math 435)
 * Fall 2025:  Mathematics of Data Science (Graduate, MATH 939: Topics in Applied Mathematics)
